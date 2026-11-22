@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PINN identification of roughness and seepage in the Mirishkor main canal"
+version: 1.0.0
+date-released: 2026-11-21
+license: MIT
+authors:
+  - family-names: Choriyorov
+    given-names: Nurbek
+    affiliation: "Scientific Research Institute of Irrigation and Water Problems; University of World Economy and Diplomacy"
+  - family-names: Seytov
+    given-names: Aybek
+    affiliation: "University of World Economy and Diplomacy"
+  - family-names: Abdujabborov
+    given-names: Zafar
+    affiliation: "National University of Uzbekistan named after Mirzo Ulugbek"
+  - family-names: Abduraxmonov
+    given-names: Olim
+    affiliation: "National University of Uzbekistan named after Mirzo Ulugbek"

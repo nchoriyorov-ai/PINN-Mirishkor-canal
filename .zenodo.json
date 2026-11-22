@@ -1,0 +1,14 @@
+{
+  "title": "PINN identification of roughness and seepage in the Mirishkor main canal (code)",
+  "upload_type": "software",
+  "description": "Python code for the joint identification of Manning roughness and a depth-dependent seepage law in pool 1 of the Mirishkor main canal (Uzbekistan) with a physics-informed neural network: Saint-Venant/Preissmann simulator, NumPy automatic differentiation, PINN, benchmarks, Fisher-information analysis and figure scripts.",
+  "creators": [
+    {"name": "Choriyorov, Nurbek", "affiliation": "Scientific Research Institute of Irrigation and Water Problems; University of World Economy and Diplomacy"},
+    {"name": "Seytov, Aybek", "affiliation": "University of World Economy and Diplomacy"},
+    {"name": "Abdujabborov, Zafar", "affiliation": "National University of Uzbekistan named after Mirzo Ulugbek"},
+    {"name": "Abduraxmonov, Olim", "affiliation": "National University of Uzbekistan named after Mirzo Ulugbek"}
+  ],
+  "keywords": ["physics-informed neural network", "Saint-Venant equations", "irrigation canal", "seepage", "Manning roughness", "inverse problem"],
+  "license": "MIT",
+  "access_right": "open"
+}
