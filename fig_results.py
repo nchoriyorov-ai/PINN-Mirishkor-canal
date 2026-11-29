@@ -126,7 +126,7 @@ def fig9():
     axs[1].scatter(ek, y, color=CAT[2], s=22, zorder=3); axs[1].axvline(0, color=INK, lw=0.8); axs[1].set_xlabel('Relative error (%)'); axs[1].set_title('(b) Seepage coefficient k_f'); axs[1].set_xlim(-14, 2)
     axs[2].scatter([r[4] for r in rows], y, color=CAT[3], s=22, zorder=3); axs[2].axvline(0.8, color=INK, lw=0.8)
     axs[2].axvspan(0.8 - 0.067, 0.8 + 0.067, color=GRID, lw=0); axs[2].text(0.86, len(rows) - 0.6, 'true ± CRLB', fontsize=6.5, color=INK2)
-    axs[2].set_xlabel('β (–)'); axs[2].set_title('(c) Pressure exponent β'); axs[2].set_xlim(-1.1, 1.2)
+    axs[2].set_xlabel('β (–)'); axs[2].set_title('(c) Depth exponent β'); axs[2].set_xlim(-1.1, 1.2)
     axs[0].set_yticks(y); axs[0].set_yticklabels([r[0] for r in rows])
     for a in axs: a.grid(axis='y', visible=True)
     fig.savefig(F + 'fig9_robustness.png'); plt.close(fig)

@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "PINN identification of roughness and seepage in the Mirishkor main canal"
-version: 1.0.0
+version: 1.1
 doi: 10.5281/zenodo.24435773
 repository-code: "https://github.com/nchoriyorov-ai/PINN-Mirishkor-canal"
-date-released: 2026-11-21
+date-released: 2026-11-29
 license: MIT
 authors:
   - family-names: Choriyorov

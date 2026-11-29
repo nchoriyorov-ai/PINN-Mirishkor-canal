@@ -8,4 +8,4 @@ plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 8, 'axes.edgecol
     'xtick.color': INK2, 'ytick.color': INK2, 'axes.spines.top': False, 'axes.spines.right': False,
     'axes.grid': True, 'grid.color': GRID, 'grid.linewidth': 0.6, 'lines.linewidth': 1.6,
     'legend.frameon': False, 'legend.fontsize': 7, 'axes.titlesize': 8.5, 'axes.titleweight': 'bold',
-    'axes.titlelocation': 'left', 'savefig.dpi': 300, 'savefig.bbox': 'tight'})
+    'axes.titlelocation': 'left', 'savefig.dpi': 600, 'savefig.bbox': 'tight'})
